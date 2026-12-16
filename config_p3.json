@@ -1,0 +1,6 @@
+{
+  "limiar_denso": 0.826,
+  "lam": 0.5,
+  "k_passagens": 5,
+  "min_latino": 0.8
+}

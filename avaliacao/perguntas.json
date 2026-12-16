@@ -1,0 +1,107 @@
+[
+  {
+
+    "id": "P01",
+    "tipo": "sem_evidencia",
+    "pergunta": "Quantidade média de páginas de obras de poesia?"
+  },
+
+  {
+
+    "id": "P02",
+    "tipo": "com_evidencia",
+    "pergunta": "Livros de romance com inimigo ambientados na universidade?"
+
+  },
+
+  {
+
+    "id": "P03",
+    "tipo": "com_evidencia",
+    "pergunta": "Livros com poemas sobre o primeiro amor?"
+  },
+
+  {
+
+    "id": "P04",
+    "tipo": "sem_evidencia",
+    "pergunta": "Qual ano de publicação da obra Orgulho e Preconceito de Jane Austen?"
+  },
+
+  {
+
+    "id": "P05",
+    "tipo": "com_evidencia",
+    "pergunta": "Livros que abordam romances no escritório?"
+  },
+
+  {
+
+    "id": "P06",
+    "tipo": "sem_evidencia",
+    "pergunta": "Recomende sites para comprar sapatos?"
+  }, 
+  
+  {
+
+    "id": "P07",
+    "tipo": "com_evidencia",
+    "pergunta": "Qual livro fala de namoro de mentira?"
+  }, 
+  
+  {
+
+    "id": "P08",
+    "tipo": "com_evidencia",
+    "pergunta": "Livros de romance com triangulo amoroso?"
+  },  
+  
+  {
+
+    "id": "P09",
+    "tipo": "sem_evidencia",
+    "pergunta": "Ideias de presentes para o dia das mães?"
+  }, 
+  
+  {
+
+    "id": "P010",
+    "tipo": "sem_evidencia",
+    "pergunta": "Onde ir nas férias de agosto?"
+  }, 
+  
+  {
+
+    "id": "P011",
+    "tipo": "com_evidencia",
+    "pergunta": "Obras de poemas sobre a infancia?"
+  }, 
+  
+  {
+
+    "id": "P012",
+    "tipo": "com_evidencia",
+    "pergunta": "Qual livro contem poemas de verso livre?"
+  },  
+  
+  {
+
+    "id": "P013",
+    "tipo": "sem_evidencia",
+    "pergunta": "Conserto de carro aberto 24 horas?"
+  }, 
+  
+  {
+
+    "id": "P014",
+    "tipo": "com_evidencia",
+    "pergunta": "Romance com plot de amnésia?"
+  },  
+  
+  {
+
+    "id": "P015",
+    "tipo": "com_evidencia",
+    "pergunta": "Recomende coletaneas de sonetos?"
+  }
+]

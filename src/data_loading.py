@@ -60,6 +60,7 @@ def load_corpus(max_docs: int | None = None) -> pd.DataFrame:
         df = con.execute("SELECT book_id, title, description, primary_genre FROM books").fetchdf()
 
     df = df[df["description"].fillna("").str.len() >= 20].reset_index(drop=True)
+    df = df.drop_duplicates(subset="book_id", keep="first").reset_index(drop=True)
     df["book_id"] = df["book_id"].astype(int)
 
     # --- Detecção de idioma: só roda UMA VEZ, depois fica salva no banco ---

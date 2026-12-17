@@ -1,0 +1,90 @@
+{
+  "validacao": [
+    {
+      "modelo": "popularidade",
+      "recall@10": 0.07434,
+      "ndcg@10": 0.040362917773779934,
+      "coverage@10": 0.00024042612991815354,
+      "n_users": 50000
+    },
+    {
+      "recall@10": 0.13148,
+      "ndcg@10": 0.07369113728576884,
+      "coverage@10": 0.012000988794787832,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 64,
+      "alpha": 1.0,
+      "segundos": 458
+    },
+    {
+      "recall@10": 0.12464,
+      "ndcg@10": 0.06735657726807107,
+      "coverage@10": 0.02148935521775496,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 64,
+      "alpha": 10.0,
+      "segundos": 447
+    },
+    {
+      "recall@10": 0.13264,
+      "ndcg@10": 0.07609981530393263,
+      "coverage@10": 0.0187633969841759,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 128,
+      "alpha": 1.0,
+      "segundos": 826
+    },
+    {
+      "recall@10": 0.1364,
+      "ndcg@10": 0.07591900386905533,
+      "coverage@10": 0.02923717191145546,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 128,
+      "alpha": 10.0,
+      "segundos": 823
+    },
+    {
+      "recall@10": 0.12956,
+      "ndcg@10": 0.07578604334164596,
+      "coverage@10": 0.027388261109549658,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 256,
+      "alpha": 1.0,
+      "segundos": 1977
+    },
+    {
+      "recall@10": 0.14596,
+      "ndcg@10": 0.08266567141575949,
+      "coverage@10": 0.03967708400353528,
+      "n_users": 50000,
+      "modelo": "als",
+      "factors": 256,
+      "alpha": 10.0,
+      "segundos": 1964
+    }
+  ],
+  "teste": [
+    {
+      "modelo": "popularidade",
+      "recall@10": 0.06312,
+      "ndcg@10": 0.03386524095147636,
+      "coverage@10": 0.00023365356287820553,
+      "n_users": 50000
+    },
+    {
+      "modelo": "als",
+      "factors": 256,
+      "alpha": 10.0,
+      "recall@10": 0.12018,
+      "ndcg@10": 0.067259404204148,
+      "coverage@10": 0.03958904063201596,
+      "n_users": 50000
+    }
+  ],
+  "k": 10
+}

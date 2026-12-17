@@ -272,18 +272,7 @@ Para cada falha: pergunta/situação, o que aconteceu, causa provável e o que f
 
 ---
 
-## 9. Demonstração (roteiro de defesa)
 
-1. `usuario ID_DO_USUARIO` → `buscar love` → comparar com `usuario nenhum` → `buscar love`.
-2. `recomendar 10` para dois usuários diferentes.
-3. `perguntar` com uma pergunta com evidência (mostrar `trechos`).
-4. `perguntar` com uma pergunta sem evidência (mostrar a recusa e se veio do portão ou do modelo).
-5. Mostrar uma das falhas da seção 7.
-
-(Ollama precisa estar aberto.)
-
----
-
-## 10. Uso de IA
+## 9. Uso de IA
 
 Ferramentas de IA foram utilizadas para a estrutura inicial deste README (seções, diagramas Mermaid e tabelas de números) a partir dos resultados do projeto. Também foram utilizadas como apoio para a construção do código e para a integração entre os sistemas isolados. Todos os resultados e saídas foram validados. Por fim, a IA forneceu apoio para o refinamento dos textos do README e para verificar se os critérios de avaliação faziam sentido, ou seja, se havia alguma falha de lógica que eu não tivesse percebido ao longo do desenvolvimento, e forneceu sugestões para regras de casos que eu não havia considerado. No entanto, todas as sugestões foram avaliadas e revisadas por mim.

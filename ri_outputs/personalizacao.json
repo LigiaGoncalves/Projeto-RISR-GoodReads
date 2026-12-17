@@ -1,0 +1,1330 @@
+{
+  "lam": 0.5,
+  "usuarios": [
+    "c5bf380ef080d3f8f95ecbe12c3acc3b",
+    "0c227a9ec50e9b72403537db2641badb",
+    "1d91ebcc37b5e26648b5857f357253e2"
+  ],
+  "resultados": [
+    {
+      "consulta": "love",
+      "n_candidatos": 100,
+      "lam": 0.5,
+      "usuarios": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b": {
+          "sobreposicao_busca_pers@k": 0.7,
+          "popularidade_mediana_busca": 21.0,
+          "popularidade_mediana_pers": 20.5,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.1,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 19751918,
+              "titulo": "Forbidden Fruit: From the Letters of Abelard and Heloise",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 17826038,
+              "titulo": "Finding Dandi (Hell Yeah! Cajun Style, #3; Hell Yeah, #9)",
+              "pos_busca": 21,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 1782183,
+              "titulo": "The Eaten Heart: Unlikely Tales of Love",
+              "pos_busca": 2,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 27761874,
+              "titulo": "Celebration After Dark",
+              "pos_busca": 4,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 34195549,
+              "titulo": "Tainted by Love",
+              "pos_busca": 3,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 27870364,
+              "titulo": "Lulu's Loves",
+              "pos_busca": 9,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 2552063,
+              "titulo": "Doomed Love",
+              "pos_busca": 13,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 11714657,
+              "titulo": "Soul Dancing",
+              "pos_busca": 8,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 8483060,
+              "titulo": "Ecstasy",
+              "pos_busca": 68,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 614700,
+              "titulo": "Come Love with Me and Be My Life: The Complete Romantic Poetry of Peter McWilliams",
+              "pos_busca": 5,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "0c227a9ec50e9b72403537db2641badb": {
+          "sobreposicao_busca_pers@k": 0.8,
+          "popularidade_mediana_busca": 21.0,
+          "popularidade_mediana_pers": 26.5,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.1,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 19751918,
+              "titulo": "Forbidden Fruit: From the Letters of Abelard and Heloise",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 1782183,
+              "titulo": "The Eaten Heart: Unlikely Tales of Love",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 34195549,
+              "titulo": "Tainted by Love",
+              "pos_busca": 3,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 28004365,
+              "titulo": "Dylan and Aubrey (The Good Ol' Boys, #3)",
+              "pos_busca": 90,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 30073195,
+              "titulo": "Seaside Whispers (Seaside Summers #8; Love in Bloom #31)",
+              "pos_busca": 7,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 27761874,
+              "titulo": "Celebration After Dark",
+              "pos_busca": 4,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 34473420,
+              "titulo": "Story of Love: Josh & Riley's Wedding Novella (The Bradens Novellas Collection; The Bradens #10; Love in Bloom #23.5)",
+              "pos_busca": 6,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 614700,
+              "titulo": "Come Love with Me and Be My Life: The Complete Romantic Poetry of Peter McWilliams",
+              "pos_busca": 5,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 26014603,
+              "titulo": "Seized by Love (The Ryders #1; Love in Bloom #38)",
+              "pos_busca": 20,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 11714657,
+              "titulo": "Soul Dancing",
+              "pos_busca": 8,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "1d91ebcc37b5e26648b5857f357253e2": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 21.0,
+          "popularidade_mediana_pers": 30.5,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.3,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 19751918,
+              "titulo": "Forbidden Fruit: From the Letters of Abelard and Heloise",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 1782183,
+              "titulo": "The Eaten Heart: Unlikely Tales of Love",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 27761874,
+              "titulo": "Celebration After Dark",
+              "pos_busca": 4,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 17826038,
+              "titulo": "Finding Dandi (Hell Yeah! Cajun Style, #3; Hell Yeah, #9)",
+              "pos_busca": 21,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 614700,
+              "titulo": "Come Love with Me and Be My Life: The Complete Romantic Poetry of Peter McWilliams",
+              "pos_busca": 5,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 34195549,
+              "titulo": "Tainted by Love",
+              "pos_busca": 3,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 519047,
+              "titulo": "Kiss Off: Poems to Set You Free",
+              "pos_busca": 94,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 27511951,
+              "titulo": "Secret Of True Love: Poems from the Heart",
+              "pos_busca": 99,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 34473420,
+              "titulo": "Story of Love: Josh & Riley's Wedding Novella (The Bradens Novellas Collection; The Bradens #10; Love in Bloom #23.5)",
+              "pos_busca": 6,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 2552063,
+              "titulo": "Doomed Love",
+              "pos_busca": 13,
+              "pos_pers": 10
+            }
+          ]
+        }
+      },
+      "top_busca": [
+        {
+          "book_id": 19751918,
+          "titulo": "Forbidden Fruit: From the Letters of Abelard and Heloise"
+        },
+        {
+          "book_id": 1782183,
+          "titulo": "The Eaten Heart: Unlikely Tales of Love"
+        },
+        {
+          "book_id": 34195549,
+          "titulo": "Tainted by Love"
+        },
+        {
+          "book_id": 27761874,
+          "titulo": "Celebration After Dark"
+        },
+        {
+          "book_id": 614700,
+          "titulo": "Come Love with Me and Be My Life: The Complete Romantic Poetry of Peter McWilliams"
+        },
+        {
+          "book_id": 34473420,
+          "titulo": "Story of Love: Josh & Riley's Wedding Novella (The Bradens Novellas Collection; The Bradens #10; Love in Bloom #23.5)"
+        },
+        {
+          "book_id": 30073195,
+          "titulo": "Seaside Whispers (Seaside Summers #8; Love in Bloom #31)"
+        },
+        {
+          "book_id": 11714657,
+          "titulo": "Soul Dancing"
+        },
+        {
+          "book_id": 27870364,
+          "titulo": "Lulu's Loves"
+        },
+        {
+          "book_id": 25340244,
+          "titulo": "The Love Series Complete Box Set (Love, #1-5)"
+        }
+      ],
+      "sobreposicao_entre_usuarios@k": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|0c227a9ec50e9b72403537db2641badb": 0.6,
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|1d91ebcc37b5e26648b5857f357253e2": 0.7,
+        "0c227a9ec50e9b72403537db2641badb|1d91ebcc37b5e26648b5857f357253e2": 0.6
+      }
+    },
+    {
+      "consulta": "heartbreak",
+      "n_candidatos": 100,
+      "lam": 0.5,
+      "usuarios": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b": {
+          "sobreposicao_busca_pers@k": 0.5,
+          "popularidade_mediana_busca": 62.5,
+          "popularidade_mediana_pers": 48.5,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.5,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 11480960,
+              "titulo": "The Trees The Trees",
+              "pos_busca": 67,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 20871835,
+              "titulo": "The Heartbreaker (The Heartbreaker, #0.5)",
+              "pos_busca": 1,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 25902734,
+              "titulo": "Summer at the Heartbreak Cafe (Lakeview Contemporary Romance #8)",
+              "pos_busca": 2,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 22047138,
+              "titulo": "Sorrow Arrow",
+              "pos_busca": 19,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 35482106,
+              "titulo": "This is How it Starts",
+              "pos_busca": 4,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 22671126,
+              "titulo": "No Experience Required (Heartbreak Cafe, #1)",
+              "pos_busca": 5,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 19390102,
+              "titulo": "After the Rain (Rains, #1.5)",
+              "pos_busca": 3,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 27202166,
+              "titulo": "A Horse Made of Fire",
+              "pos_busca": 12,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 25266817,
+              "titulo": "The Heartbreakers (The Heartbreakers Chronicles, #1)",
+              "pos_busca": 21,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 10875642,
+              "titulo": "The Bled",
+              "pos_busca": 20,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "0c227a9ec50e9b72403537db2641badb": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 62.5,
+          "popularidade_mediana_pers": 74.0,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.2,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 20871835,
+              "titulo": "The Heartbreaker (The Heartbreaker, #0.5)",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 25902734,
+              "titulo": "Summer at the Heartbreak Cafe (Lakeview Contemporary Romance #8)",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 16057725,
+              "titulo": "Broken (This, #1)",
+              "pos_busca": 6,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 25756069,
+              "titulo": "Stone Cold Bad (Stone Brothers, #1)",
+              "pos_busca": 13,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 35482106,
+              "titulo": "This is How it Starts",
+              "pos_busca": 4,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 22671126,
+              "titulo": "No Experience Required (Heartbreak Cafe, #1)",
+              "pos_busca": 5,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 13141089,
+              "titulo": "Pear Shaped",
+              "pos_busca": 39,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 19134941,
+              "titulo": "All the Things I Never Said",
+              "pos_busca": 26,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 25415936,
+              "titulo": "Breakup Formula",
+              "pos_busca": 8,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 13403642,
+              "titulo": "My Daughter My Mother",
+              "pos_busca": 14,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "1d91ebcc37b5e26648b5857f357253e2": {
+          "sobreposicao_busca_pers@k": 0.5,
+          "popularidade_mediana_busca": 62.5,
+          "popularidade_mediana_pers": 48.5,
+          "poesia_busca": 0.1,
+          "poesia_pers": 0.6,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 20871835,
+              "titulo": "The Heartbreaker (The Heartbreaker, #0.5)",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 25902734,
+              "titulo": "Summer at the Heartbreak Cafe (Lakeview Contemporary Romance #8)",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 11480960,
+              "titulo": "The Trees The Trees",
+              "pos_busca": 67,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 22047138,
+              "titulo": "Sorrow Arrow",
+              "pos_busca": 19,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 35482106,
+              "titulo": "This is How it Starts",
+              "pos_busca": 4,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 22671126,
+              "titulo": "No Experience Required (Heartbreak Cafe, #1)",
+              "pos_busca": 5,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 56756,
+              "titulo": "Story People: Selected Stories & Drawings of Brian Andreas",
+              "pos_busca": 15,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 19390102,
+              "titulo": "After the Rain (Rains, #1.5)",
+              "pos_busca": 3,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 27202166,
+              "titulo": "A Horse Made of Fire",
+              "pos_busca": 12,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 10875642,
+              "titulo": "The Bled",
+              "pos_busca": 20,
+              "pos_pers": 10
+            }
+          ]
+        }
+      },
+      "top_busca": [
+        {
+          "book_id": 20871835,
+          "titulo": "The Heartbreaker (The Heartbreaker, #0.5)"
+        },
+        {
+          "book_id": 25902734,
+          "titulo": "Summer at the Heartbreak Cafe (Lakeview Contemporary Romance #8)"
+        },
+        {
+          "book_id": 19390102,
+          "titulo": "After the Rain (Rains, #1.5)"
+        },
+        {
+          "book_id": 35482106,
+          "titulo": "This is How it Starts"
+        },
+        {
+          "book_id": 22671126,
+          "titulo": "No Experience Required (Heartbreak Cafe, #1)"
+        },
+        {
+          "book_id": 16057725,
+          "titulo": "Broken (This, #1)"
+        },
+        {
+          "book_id": 17315020,
+          "titulo": "Remembering Love"
+        },
+        {
+          "book_id": 25415936,
+          "titulo": "Breakup Formula"
+        },
+        {
+          "book_id": 26216149,
+          "titulo": "Lost in You (Swanson Court, #3)"
+        },
+        {
+          "book_id": 438861,
+          "titulo": "In Pursuit of Love"
+        }
+      ],
+      "sobreposicao_entre_usuarios@k": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|0c227a9ec50e9b72403537db2641badb": 0.4,
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|1d91ebcc37b5e26648b5857f357253e2": 0.9,
+        "0c227a9ec50e9b72403537db2641badb|1d91ebcc37b5e26648b5857f357253e2": 0.4
+      }
+    },
+    {
+      "consulta": "grief and loss",
+      "n_candidatos": 100,
+      "lam": 0.5,
+      "usuarios": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b": {
+          "sobreposicao_busca_pers@k": 0.8,
+          "popularidade_mediana_busca": 6.0,
+          "popularidade_mediana_pers": 10.0,
+          "poesia_busca": 0.9,
+          "poesia_pers": 0.9,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 563644,
+              "titulo": "Elegy",
+              "pos_busca": 5,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 18050043,
+              "titulo": "Book of Hours: Poems",
+              "pos_busca": 30,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 31839051,
+              "titulo": "Language Lesson",
+              "pos_busca": 1,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 29570510,
+              "titulo": "Sun & Urn: Poems",
+              "pos_busca": 9,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 18752226,
+              "titulo": "Life After",
+              "pos_busca": 2,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 32507285,
+              "titulo": "Phantoms as Euphemisms for Disaster",
+              "pos_busca": 7,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 26014646,
+              "titulo": "A Slow Archive: Poems",
+              "pos_busca": 3,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 34372097,
+              "titulo": "Walking through the Forest: love, loss and other tall trees",
+              "pos_busca": 4,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 26154339,
+              "titulo": "Spectre Specter Blue Ravine",
+              "pos_busca": 6,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 16293160,
+              "titulo": "Small Porcelain Head",
+              "pos_busca": 35,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "0c227a9ec50e9b72403537db2641badb": {
+          "sobreposicao_busca_pers@k": 0.8,
+          "popularidade_mediana_busca": 6.0,
+          "popularidade_mediana_pers": 8.5,
+          "poesia_busca": 0.9,
+          "poesia_pers": 0.8,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 35083833,
+              "titulo": "Flutter",
+              "pos_busca": 41,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 31839051,
+              "titulo": "Language Lesson",
+              "pos_busca": 1,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 34372097,
+              "titulo": "Walking through the Forest: love, loss and other tall trees",
+              "pos_busca": 4,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 32942666,
+              "titulo": "the princess saves herself in this one",
+              "pos_busca": 23,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 26014646,
+              "titulo": "A Slow Archive: Poems",
+              "pos_busca": 3,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 563644,
+              "titulo": "Elegy",
+              "pos_busca": 5,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 32507285,
+              "titulo": "Phantoms as Euphemisms for Disaster",
+              "pos_busca": 7,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 26154339,
+              "titulo": "Spectre Specter Blue Ravine",
+              "pos_busca": 6,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 1411611,
+              "titulo": "Weep Not for Me: In Memory of a Beloved Cat",
+              "pos_busca": 8,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 18752226,
+              "titulo": "Life After",
+              "pos_busca": 2,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "1d91ebcc37b5e26648b5857f357253e2": {
+          "sobreposicao_busca_pers@k": 0.9,
+          "popularidade_mediana_busca": 6.0,
+          "popularidade_mediana_pers": 8.5,
+          "poesia_busca": 0.9,
+          "poesia_pers": 0.9,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 563644,
+              "titulo": "Elegy",
+              "pos_busca": 5,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 18050043,
+              "titulo": "Book of Hours: Poems",
+              "pos_busca": 30,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 31839051,
+              "titulo": "Language Lesson",
+              "pos_busca": 1,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 18752226,
+              "titulo": "Life After",
+              "pos_busca": 2,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 29570510,
+              "titulo": "Sun & Urn: Poems",
+              "pos_busca": 9,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 26014646,
+              "titulo": "A Slow Archive: Poems",
+              "pos_busca": 3,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 34372097,
+              "titulo": "Walking through the Forest: love, loss and other tall trees",
+              "pos_busca": 4,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 32507285,
+              "titulo": "Phantoms as Euphemisms for Disaster",
+              "pos_busca": 7,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 26154339,
+              "titulo": "Spectre Specter Blue Ravine",
+              "pos_busca": 6,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 1411611,
+              "titulo": "Weep Not for Me: In Memory of a Beloved Cat",
+              "pos_busca": 8,
+              "pos_pers": 10
+            }
+          ]
+        }
+      },
+      "top_busca": [
+        {
+          "book_id": 31839051,
+          "titulo": "Language Lesson"
+        },
+        {
+          "book_id": 18752226,
+          "titulo": "Life After"
+        },
+        {
+          "book_id": 26014646,
+          "titulo": "A Slow Archive: Poems"
+        },
+        {
+          "book_id": 34372097,
+          "titulo": "Walking through the Forest: love, loss and other tall trees"
+        },
+        {
+          "book_id": 563644,
+          "titulo": "Elegy"
+        },
+        {
+          "book_id": 26154339,
+          "titulo": "Spectre Specter Blue Ravine"
+        },
+        {
+          "book_id": 32507285,
+          "titulo": "Phantoms as Euphemisms for Disaster"
+        },
+        {
+          "book_id": 1411611,
+          "titulo": "Weep Not for Me: In Memory of a Beloved Cat"
+        },
+        {
+          "book_id": 29570510,
+          "titulo": "Sun & Urn: Poems"
+        },
+        {
+          "book_id": 1733805,
+          "titulo": "All The Poems You Need to Say Goodbye"
+        }
+      ],
+      "sobreposicao_entre_usuarios@k": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|0c227a9ec50e9b72403537db2641badb": 0.7,
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|1d91ebcc37b5e26648b5857f357253e2": 0.9,
+        "0c227a9ec50e9b72403537db2641badb|1d91ebcc37b5e26648b5857f357253e2": 0.8
+      }
+    },
+    {
+      "consulta": "summer",
+      "n_candidatos": 100,
+      "lam": 0.5,
+      "usuarios": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b": {
+          "sobreposicao_busca_pers@k": 0.9,
+          "popularidade_mediana_busca": 53.0,
+          "popularidade_mediana_pers": 43.5,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.0,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 23203019,
+              "titulo": "Lasting Summer: Loving Summer #5 (Loving Summer Series)",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 18300640,
+              "titulo": "Lasting Summer (Loving Summer, #5)",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 20328820,
+              "titulo": "Loving Summer (Loving Summer Series)",
+              "pos_busca": 3,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 22451363,
+              "titulo": "The Story of You",
+              "pos_busca": 4,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 23590461,
+              "titulo": "Free Fall (Donovan Brothers #3)",
+              "pos_busca": 9,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 19435585,
+              "titulo": "The Summer I Turned Pretty (Summer #1)",
+              "pos_busca": 7,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 17571790,
+              "titulo": "The Complete Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer",
+              "pos_busca": 5,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 16074933,
+              "titulo": "Fifteenth Summer",
+              "pos_busca": 11,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 11410104,
+              "titulo": "The Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer",
+              "pos_busca": 6,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 18935414,
+              "titulo": "Secrets of the fall (Donovan brothers, #2) (Loving Summer, #4)",
+              "pos_busca": 10,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "0c227a9ec50e9b72403537db2641badb": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 53.0,
+          "popularidade_mediana_pers": 218.5,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.0,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 6584188,
+              "titulo": "It's Not Summer Without You (Summer, #2)",
+              "pos_busca": 20,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 22451363,
+              "titulo": "The Story of You",
+              "pos_busca": 4,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 23203019,
+              "titulo": "Lasting Summer: Loving Summer #5 (Loving Summer Series)",
+              "pos_busca": 1,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 2882778,
+              "titulo": "Tan Lines: Sand, Surf, and Secrets / Rays, Romance, and Rivalry / Beaches, Boys, and Betrayal (Summer, #5-7)",
+              "pos_busca": 13,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 2135550,
+              "titulo": "Beach Blondes: June Dreams / July's Promise / August Magic (Summer, #1-3)",
+              "pos_busca": 30,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 20328820,
+              "titulo": "Loving Summer (Loving Summer Series)",
+              "pos_busca": 3,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 18300640,
+              "titulo": "Lasting Summer (Loving Summer, #5)",
+              "pos_busca": 2,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 11410104,
+              "titulo": "The Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer",
+              "pos_busca": 6,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 33401298,
+              "titulo": "The Summer Palace (Captive Prince, #3.5; Captive Prince Short Stories, #2)",
+              "pos_busca": 77,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 22317828,
+              "titulo": "The Summer I Turned Pretty Complete Series",
+              "pos_busca": 8,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "1d91ebcc37b5e26648b5857f357253e2": {
+          "sobreposicao_busca_pers@k": 0.9,
+          "popularidade_mediana_busca": 53.0,
+          "popularidade_mediana_pers": 53.0,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.0,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 23203019,
+              "titulo": "Lasting Summer: Loving Summer #5 (Loving Summer Series)",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 20328820,
+              "titulo": "Loving Summer (Loving Summer Series)",
+              "pos_busca": 3,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 18300640,
+              "titulo": "Lasting Summer (Loving Summer, #5)",
+              "pos_busca": 2,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 22451363,
+              "titulo": "The Story of You",
+              "pos_busca": 4,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 11410104,
+              "titulo": "The Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer",
+              "pos_busca": 6,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 6584188,
+              "titulo": "It's Not Summer Without You (Summer, #2)",
+              "pos_busca": 20,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 23590461,
+              "titulo": "Free Fall (Donovan Brothers #3)",
+              "pos_busca": 9,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 18935414,
+              "titulo": "Secrets of the fall (Donovan brothers, #2) (Loving Summer, #4)",
+              "pos_busca": 10,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 17571790,
+              "titulo": "The Complete Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer",
+              "pos_busca": 5,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 19435585,
+              "titulo": "The Summer I Turned Pretty (Summer #1)",
+              "pos_busca": 7,
+              "pos_pers": 10
+            }
+          ]
+        }
+      },
+      "top_busca": [
+        {
+          "book_id": 23203019,
+          "titulo": "Lasting Summer: Loving Summer #5 (Loving Summer Series)"
+        },
+        {
+          "book_id": 18300640,
+          "titulo": "Lasting Summer (Loving Summer, #5)"
+        },
+        {
+          "book_id": 20328820,
+          "titulo": "Loving Summer (Loving Summer Series)"
+        },
+        {
+          "book_id": 22451363,
+          "titulo": "The Story of You"
+        },
+        {
+          "book_id": 17571790,
+          "titulo": "The Complete Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer"
+        },
+        {
+          "book_id": 11410104,
+          "titulo": "The Summer I Turned Pretty Trilogy: The Summer I Turned Pretty; It's Not Summer Without You; We'll Always Have Summer"
+        },
+        {
+          "book_id": 19435585,
+          "titulo": "The Summer I Turned Pretty (Summer #1)"
+        },
+        {
+          "book_id": 22317828,
+          "titulo": "The Summer I Turned Pretty Complete Series"
+        },
+        {
+          "book_id": 23590461,
+          "titulo": "Free Fall (Donovan Brothers #3)"
+        },
+        {
+          "book_id": 18935414,
+          "titulo": "Secrets of the fall (Donovan brothers, #2) (Loving Summer, #4)"
+        }
+      ],
+      "sobreposicao_entre_usuarios@k": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|0c227a9ec50e9b72403537db2641badb": 0.5,
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|1d91ebcc37b5e26648b5857f357253e2": 0.9,
+        "0c227a9ec50e9b72403537db2641badb|1d91ebcc37b5e26648b5857f357253e2": 0.6
+      }
+    },
+    {
+      "consulta": "wuthering heights",
+      "n_candidatos": 69,
+      "lam": 0.5,
+      "usuarios": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 11.0,
+          "popularidade_mediana_pers": 5.0,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.1,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 28247151,
+              "titulo": "Wuthering Heights",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 15724236,
+              "titulo": "Wuthering Nights",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 28445086,
+              "titulo": "Wuthering Heights: By Emily Brontë & Illustrated (An Audiobook Free!)",
+              "pos_busca": 3,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 13419813,
+              "titulo": "Fort Gorgeous",
+              "pos_busca": 26,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 6310336,
+              "titulo": "Wichrowe wzgórza",
+              "pos_busca": 4,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 17855764,
+              "titulo": "مرتفعات وذرنج",
+              "pos_busca": 8,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 30642839,
+              "titulo": "Wuthering Heights (Falcon Classics) [The 50 Best Classic Books Ever - # 05]",
+              "pos_busca": 6,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 21951334,
+              "titulo": "مرتفعات وذرينغ",
+              "pos_busca": 22,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 23914491,
+              "titulo": "مرتفعات ويذرنغ",
+              "pos_busca": 12,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 12373522,
+              "titulo": "Rüzgarlı Tepe",
+              "pos_busca": 21,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "0c227a9ec50e9b72403537db2641badb": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 11.0,
+          "popularidade_mediana_pers": 8.0,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.1,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 28247151,
+              "titulo": "Wuthering Heights",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 15724236,
+              "titulo": "Wuthering Nights",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 28445086,
+              "titulo": "Wuthering Heights: By Emily Brontë & Illustrated (An Audiobook Free!)",
+              "pos_busca": 3,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 6310336,
+              "titulo": "Wichrowe wzgórza",
+              "pos_busca": 4,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 21878203,
+              "titulo": "The Annotated Wuthering Heights",
+              "pos_busca": 5,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 295149,
+              "titulo": "Selected Poems",
+              "pos_busca": 25,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 12373522,
+              "titulo": "Rüzgarlı Tepe",
+              "pos_busca": 21,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 18823006,
+              "titulo": "Solsbury Hill: A Novel of Wuthering Heights",
+              "pos_busca": 31,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 30642839,
+              "titulo": "Wuthering Heights (Falcon Classics) [The 50 Best Classic Books Ever - # 05]",
+              "pos_busca": 6,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 13570248,
+              "titulo": "Uğultulu Tepeler",
+              "pos_busca": 16,
+              "pos_pers": 10
+            }
+          ]
+        },
+        "1d91ebcc37b5e26648b5857f357253e2": {
+          "sobreposicao_busca_pers@k": 0.6,
+          "popularidade_mediana_busca": 11.0,
+          "popularidade_mediana_pers": 17.5,
+          "poesia_busca": 0.0,
+          "poesia_pers": 0.4,
+          "sem_vetor_no_topo": 0,
+          "top_pers": [
+            {
+              "book_id": 28247151,
+              "titulo": "Wuthering Heights",
+              "pos_busca": 1,
+              "pos_pers": 1
+            },
+            {
+              "book_id": 15724236,
+              "titulo": "Wuthering Nights",
+              "pos_busca": 2,
+              "pos_pers": 2
+            },
+            {
+              "book_id": 28445086,
+              "titulo": "Wuthering Heights: By Emily Brontë & Illustrated (An Audiobook Free!)",
+              "pos_busca": 3,
+              "pos_pers": 3
+            },
+            {
+              "book_id": 295149,
+              "titulo": "Selected Poems",
+              "pos_busca": 25,
+              "pos_pers": 4
+            },
+            {
+              "book_id": 6310336,
+              "titulo": "Wichrowe wzgórza",
+              "pos_busca": 4,
+              "pos_pers": 5
+            },
+            {
+              "book_id": 704905,
+              "titulo": "Sands of the Well",
+              "pos_busca": 51,
+              "pos_pers": 6
+            },
+            {
+              "book_id": 13225,
+              "titulo": "Best Poems of the Brontë Sisters",
+              "pos_busca": 42,
+              "pos_pers": 7
+            },
+            {
+              "book_id": 21878203,
+              "titulo": "The Annotated Wuthering Heights",
+              "pos_busca": 5,
+              "pos_pers": 8
+            },
+            {
+              "book_id": 13419813,
+              "titulo": "Fort Gorgeous",
+              "pos_busca": 26,
+              "pos_pers": 9
+            },
+            {
+              "book_id": 602377,
+              "titulo": "بلندیهای بادگیر‌ - عشق هرگز نمی میرد",
+              "pos_busca": 7,
+              "pos_pers": 10
+            }
+          ]
+        }
+      },
+      "top_busca": [
+        {
+          "book_id": 28247151,
+          "titulo": "Wuthering Heights"
+        },
+        {
+          "book_id": 15724236,
+          "titulo": "Wuthering Nights"
+        },
+        {
+          "book_id": 28445086,
+          "titulo": "Wuthering Heights: By Emily Brontë & Illustrated (An Audiobook Free!)"
+        },
+        {
+          "book_id": 6310336,
+          "titulo": "Wichrowe wzgórza"
+        },
+        {
+          "book_id": 21878203,
+          "titulo": "The Annotated Wuthering Heights"
+        },
+        {
+          "book_id": 30642839,
+          "titulo": "Wuthering Heights (Falcon Classics) [The 50 Best Classic Books Ever - # 05]"
+        },
+        {
+          "book_id": 602377,
+          "titulo": "بلندیهای بادگیر‌ - عشق هرگز نمی میرد"
+        },
+        {
+          "book_id": 17855764,
+          "titulo": "مرتفعات وذرنج"
+        },
+        {
+          "book_id": 20342291,
+          "titulo": "Cime tempestose"
+        },
+        {
+          "book_id": 2425919,
+          "titulo": "Cumbres borrascosas"
+        }
+      ],
+      "sobreposicao_entre_usuarios@k": {
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|0c227a9ec50e9b72403537db2641badb": 0.6,
+        "c5bf380ef080d3f8f95ecbe12c3acc3b|1d91ebcc37b5e26648b5857f357253e2": 0.5,
+        "0c227a9ec50e9b72403537db2641badb|1d91ebcc37b5e26648b5857f357253e2": 0.6
+      }
+    }
+  ]
+}

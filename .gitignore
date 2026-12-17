@@ -26,3 +26,5 @@ eda_outputs/
 # Editor / SO
 .vscode/
 .DS_Store
+
+.venv_antigo/
